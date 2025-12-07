@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Задание 6: Слайдер изображений</title>
+    <link rel="stylesheet" href="task6.css">
+</head>
+<body>
+
+    <nav class="main-nav">
+        <div class="container">
+            <div class="nav-content">
+                <div class="nav-title">Задание 6</div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="#slider-section">Слайдер</a></li>
+                    <li><a href="#about-section">Описание</a></li>
+                    <li><a href="#controls-section">Управление</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header class="page-header">
+            <h1>Интерактивный слайдер изображений</h1>
+            <p>Реализация слайдера с использованием HTML, CSS и JavaScript</p>
+        </header>
+        <main>
+            <section id="slider-section" class="slider-section">
+                <h2>Галерея изображений</h2>
+                
+                <div class="slider-container">
+                    <div class="slider">
+                        <div class="slide active">
+                            <div class="slide-image" id="slide1">
+                                <div class="image-placeholder">
+                                    <span>1</span>
+                                    <p class="placeholder-text">Здесь будет ваше первое изображение</p>
+                                </div>
+                            </div>
+                            <div class="slide-info">
+                                <h3>Природа</h3>
+                                <p>Красивые пейзажи и природные ландшафты. Идеально для демонстрации возможностей слайдера.</p>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <div class="slide-image" id="slide2">
+                                <div class="image-placeholder">
+                                    <span>2</span>
+                                    <p class="placeholder-text">Здесь будет ваше второе изображение</p>
+                                </div>
+                            </div>
+                            <div class="slide-info">
+                                <h3>Города</h3>
+                                <p>Архитектура и городские пейзажи. Показывает разнообразие контента в слайдере.</p>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <div class="slide-image" id="slide3">
+                                <div class="image-placeholder">
+                                    <span>3</span>
+                                    <p class="placeholder-text">Здесь будет ваше третье изображение</p>
+                                </div>
+                            </div>
+                            <div class="slide-info">
+                                <h3>Технологии</h3>
+                                <p>Современные гаджеты и инновации. Демонстрирует техническую направленность.</p>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <div class="slide-image" id="slide4">
+                                <div class="image-placeholder">
+                                    <span>4</span>
+                                    <p class="placeholder-text">Здесь будет ваше четвертое изображение</p>
+                                </div>
+                            </div>
+                            <div class="slide-info">
+                                <h3>Искусство</h3>
+                                <p>Творческие работы и художественные произведения. Добавляет эстетическую ценность.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="slider-btn prev-btn" aria-label="Предыдущий слайд">‹</button>
+                    <button class="slider-btn next-btn" aria-label="Следующий слайд">›</button>
+                    <div class="slider-indicators">
+                        <button class="indicator active" data-slide="0"></button>
+                        <button class="indicator" data-slide="1"></button>
+                        <button class="indicator" data-slide="2"></button>
+                        <button class="indicator" data-slide="3"></button>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="page-footer">
+            <div class="footer-content">
+                <p>Практическое задание №6 по веб-разработке</p>
+                <p>Слайдер изображений | Все элементы соответствуют образцу</p>
+                <p class="footer-note">*Цвета могут немного отличаться от образца</p>
+            </div>
+        </footer>
+    </div>
+    <script src="task6.js"></script>
+</body>
+</html>
